@@ -5,7 +5,7 @@
  */
 
 /** Where the public site lives when VITE_PUBLIC_URL is not set (previews then canonicalise to production). */
-export const DEFAULT_PUBLIC_ORIGIN = 'https://musilynk.vercel.app';
+export const DEFAULT_PUBLIC_ORIGIN = 'https://www.musilynk.com';
 
 /** The public origin, no trailing slash: VITE_PUBLIC_URL (Vite's env in the browser, process.env in Node). */
 export function publicOrigin(): string {

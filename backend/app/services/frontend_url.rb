@@ -2,7 +2,7 @@
 # to the production Vercel URL. Shared by anything that needs to build a canonical link back to
 # the SPA (sitemap, share pages, notification emails, auth links).
 class FrontendUrl
-  PRODUCTION_FRONTEND_URL = "https://musilynk.vercel.app".freeze
+  PRODUCTION_FRONTEND_URL = "https://www.musilynk.com".freeze
 
   def self.base
     configured = ENV["FRONTEND_URL"].to_s.strip.sub(%r{/+\z}, "")

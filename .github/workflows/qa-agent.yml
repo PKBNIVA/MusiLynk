@@ -11,7 +11,7 @@ on:
       base_url:
         description: Frontend URL to test
         required: false
-        default: https://musilynk.vercel.app
+        default: https://www.musilynk.com
       api_base_url:
         description: Rails API URL including /api
         required: false
@@ -61,7 +61,7 @@ jobs:
     outputs:
       summary: ${{ steps.summary.outputs.text }}
     env:
-      QA_BASE_URL: ${{ inputs.base_url || 'https://musilynk.vercel.app' }}
+      QA_BASE_URL: ${{ inputs.base_url || 'https://www.musilynk.com' }}
       QA_API_BASE_URL: ${{ inputs.api_base_url || 'https://musilynk-api-production.up.railway.app/api' }}
       QA_FULL_MATRIX: ${{ inputs.full_browser_matrix && 'true' || 'false' }}
       # Deploy verification: a manual run (dispatched from the branch that was just deployed)
